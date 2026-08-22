@@ -45,7 +45,16 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     };
 
-    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    let scrollTicking = false;
+    window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+            requestAnimationFrame(() => {
+                updateActiveNav();
+                scrollTicking = false;
+            });
+            scrollTicking = true;
+        }
+    }, { passive: true });
     updateActiveNav();
 
     // 4) CV download tracking
@@ -111,11 +120,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const applyTheme = (theme) => {
         htmlElement.setAttribute('data-theme', theme);
         localStorage.setItem('theme', theme);
-        
+
         // Mobile status bar sync
         const themeColor = theme === 'dark' ? '#0f172a' : '#ffffff';
         let metaThemeColor = document.querySelector('meta[name="theme-color"]:not([media])');
-        
+
         if (!metaThemeColor) {
             metaThemeColor = document.createElement('meta');
             metaThemeColor.setAttribute('name', 'theme-color');
