@@ -410,6 +410,26 @@ body {
 }
 
 /* ── SKILLS ── */
+.skills-group {
+    margin-bottom: 3rem;
+}
+
+.skills-group:last-child {
+    margin-bottom: 0;
+}
+
+.skills-group-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.skills-group-subtitle {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
 .skills-grid {
     display: grid;
     gap: 2rem;
