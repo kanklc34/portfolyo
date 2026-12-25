@@ -1,0 +1,23 @@
+# Kan Kılıç
+
+> Software Engineering student working on AI/ML, LLM systems and backend. Istanbul Beykent University, graduating 2027. Open to internships and entry-level roles (AI/ML, backend, full-stack).
+
+This is the personal portfolio of Kan Kılıç (GitHub: kanklc34). Limitations are listed next to results and should be quoted with them.
+
+## Full profile
+- [Complete profile (Markdown)](https://kanklc34.github.io/portfolyo/profile.md): all projects, publication, competitions, skills, certificates
+- [Résumé (JSON Resume)](https://kanklc34.github.io/portfolyo/resume.json): structured data
+- [CV, English (PDF)](https://kanklc34.github.io/portfolyo/cv/Kan_Kilic_CV_EN.pdf)
+- [CV, Turkish (PDF)](https://kanklc34.github.io/portfolyo/cv/Kan_Kilic_CV_TR.pdf)
+
+## Pages
+- [English](https://kanklc34.github.io/portfolyo/)
+- [Türkçe](https://kanklc34.github.io/portfolyo/tr/)
+
+## Profiles
+- [GitHub](https://github.com/kanklc34)
+- [Hugging Face](https://huggingface.co/kanklc)
+- [LinkedIn](https://www.linkedin.com/in/kankilic/)
+- [Kaggle](https://www.kaggle.com/kankilic)
+- [Medium](https://medium.com/@kanklc)
+- [YouTube](https://www.youtube.com/@kankilic0)
